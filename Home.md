@@ -1,6 +1,6 @@
-#### Welcome to the dao_generator wiki!
+#### Welcome to the cowboy wiki!
 
-```dao_generator``` parse ```model``` files and parse ```mapper``` files. and it generate c++ codes.if has no error.
+```cowboy``` parse ```model``` files and parse ```mapper``` files. and it generate c++ codes.if has no error.
 
 ### model file
 model file is normal c++ header file with extension ".h"
@@ -40,7 +40,7 @@ struct customer_t
 };
 ```
 ### //@Models
-define model file.dao_generator parse model files which first line is ```//@Models```
+define model file .cowboy parse model files which first line is ```//@Models```
 
 #### //@Model
 define a model.
@@ -65,7 +65,7 @@ struct customer_order_t :customer_t
 
 ## mapper file
 mapper file is normal c++ file with extension ```.h```  
-mapper file first line is ```//@Mappers```.dao_generator will scan a dir files. parse all files witch first line is ```//@Mappers```
+mapper file first line is ```//@Mappers```.cowboy will scan a directory. all files witch first line is ```//@Mappers```
 
 eg:
 
